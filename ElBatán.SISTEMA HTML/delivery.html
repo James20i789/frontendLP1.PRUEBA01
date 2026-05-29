@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content">
+    <div class="container">
+      <div class="card">
+        <h1>Gestión de Delivery</h1>
+        
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+          <button onclick="nuevoPedidoDelivery()" class="btn btn-success">Nuevo Pedido</button>
+          <button onclick="mostrarPendientes()" class="btn"> Pendientes</button>
+          <button onclick="mostrarEnRuta()" class="btn btn-warning"> En Ruta</button>
+          <button onclick="mostrarEntregados()" class="btn btn-success"> Entregados</button>
+        </div>
+        
+        <div id="deliveryContent">
+          <div style="text-align: center; padding: 3rem;">
+            <h3>Gestión de pedidos de delivery</h3>
+            <p>Selecciona una acción para comenzar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/delivery.js"></script>
+</body>
+</html>

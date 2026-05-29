@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control de Merma - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content">
+    <div class="container">
+      <div class="card">
+        <h1> Control de Merma</h1>
+        <p>Registro de pérdidas y productos dañados</p>
+        
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+          <button onclick="nuevoRegistroMerma()" class="btn btn-danger">Nuevo Registro</button>
+          <button onclick="mostrarHistorialMerma()" class="btn"> Historial</button>
+          <button onclick="verEstadisticasMerma()" class="btn btn-warning">Estadísticas</button>
+        </div>
+        
+        <div id="mermaContent">
+          <!-- Contenido dinámico -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/merma.js"></script>
+</body>
+</html>

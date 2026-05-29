@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprobante - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    @media print {
+      body { margin: 0; font-size: 12px; }
+      .no-print { display: none !important; }
+      .container { max-width: none; padding: 0; }
+      .card { box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content" style="padding: 1rem 0;">
+    <div class="container">
+      <div class="card" style="max-width: 500px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <h1 style="color: var(--color-primary);">COMPROBANTE</h1>
+          <p>Pedido procesado correctamente</p>
+        </div>
+
+        <div id="comprobanteContent">
+          <!-- Contenido dinámico -->
+          <div style="text-align: center; background: var(--color-success); color: white; padding: 1rem; border-radius: 10px; margin-bottom: 2rem;">
+            <h2 id="comprobanteId"></h2>
+            <p style="margin: 0.5rem 0;">Fecha: <span id="fechaPedido"></span></p>
+          </div>
+
+          <div id="itemsLista" style="margin-bottom: 2rem;">
+            <!-- Items del pedido -->
+          </div>
+
+          <div style="border-top: 3px solid var(--color-primary); padding-top: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 1.3rem; margin-bottom: 1rem;">
+              <strong>TOTAL:</strong>
+              <strong id="totalComprobante"></strong>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;" class="no-print">
+          <button onclick="imprimirComprobante()" class="btn btn-success"> Imprimir</button>
+          <a href="pos.html" class="btn"> Nuevo Pedido</a>
+          <a href="panel.html" class="btn">Reportes</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/comprobante.js"></script>
+</body>
+</html>

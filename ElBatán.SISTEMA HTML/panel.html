@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Admin - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content" style="padding: 2rem 0;">
+    <div class="container">
+      <div class="card">
+        <h1> PANEL DE ADMINISTRACIÓN</h1>
+        <p>Bienvenido al panel de control completo del sistema.</p>
+        
+        <div class="grid">
+          <div onclick="window.location.href='registro.html'" style="cursor:pointer; padding: 2rem; text-align: center; border: 2px dashed var(--color-border); border-radius: 10px; transition: all 0.3s;">
+            <h3> Registro Productos</h3>
+            <p>Agregar/editar productos del menú</p>
+          </div>
+          
+          <div onclick="window.location.href='usuarios.html'" style="cursor:pointer; padding: 2rem; text-align: center; border: 2px dashed var(--color-border); border-radius: 10px; transition: all 0.3s;">
+            <h3>Gestión Usuarios</h3>
+            <p>Administrar cuentas de empleados</p>
+          </div>
+          
+          <div onclick="window.location.href='resumen.html'" style="cursor:pointer; padding: 2rem; text-align: center; border: 2px dashed var(--color-border); border-radius: 10px; transition: all 0.3s;">
+            <h3>Resumen Ventas</h3>
+            <p>Estadísticas completas del sistema</p>
+          </div>
+        </div>
+        
+        <div style="margin-top: 3rem;">
+          <a href="pos.html" class="btn"> Ir al POS</a>
+          <a href="dashboard.html" class="btn btn-success" style="margin-left: 1rem;"> Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+</body>
+</html>

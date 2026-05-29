@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content">
+    <div class="container">
+      <div class="card">
+        <h1> Dashboard</h1>
+        <p>Resumen ejecutivo del negocio en tiempo real</p>
+        
+        <div class="grid" id="metricas" style="margin-top: 2rem;">
+          <!-- Métricas dinámicas -->
+        </div>
+      </div>
+      
+      <div class="grid">
+        <div class="card">
+          <h3>Ventas Hoy</h3>
+          <canvas id="ventasChart" width="400" height="200"></canvas>
+        </div>
+        
+        <div class="card">
+          <h3>Stock Crítico</h3>
+          <div id="stockCritico"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

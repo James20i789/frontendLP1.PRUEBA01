@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportes - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content">
+    <div class="container">
+      <div class="card">
+        <h1>📈 Reportes y Resumen</h1>
+        
+        <div class="grid">
+          <button onclick="reporteVentas()" class="card" style="text-align: center; cursor: pointer; padding: 2rem;">
+            <h3>Ventas</h3>
+            <p>Totales y por período</p>
+          </button>
+          <button onclick="reporteProductos()" class="card" style="text-align: center; cursor: pointer; padding: 2rem;">
+            <h3>Productos Más Vendidos</h3>
+            <p>Ranking de ventas</p>
+          </button>
+          <button onclick="reporteDelivery()" class="card" style="text-align: center; cursor: pointer; padding: 2rem;">
+            <h3> Delivery</h3>
+            <p>Estadísticas de entregas</p>
+          </button>
+          <button onclick="reporteMerma()" class="card" style="text-align: center; cursor: pointer; padding: 2rem;">
+            <h3>Merma</h3>
+            <p>Control de pérdidas</p>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/reportes.js"></script>
+</body>
+</html>

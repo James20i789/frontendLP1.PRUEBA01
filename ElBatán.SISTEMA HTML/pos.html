@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POS - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content" style="padding: 1rem 0;">
+    <div class="container">
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+          <h1>  | POS - Punto de Venta  |</h1>
+          <div>
+            <span id="pedidoId" style="background: var(--color-bg); padding: 0.5rem 1rem; border-radius: 20px; font-weight: 500;"></span>
+            <button onclick="nuevoPedido()" class="btn btn-success" style="margin-left: 1rem;">Nuevo Pedido</button>
+          </div>
+        </div>
+
+        <div class="pos-grid">
+          <!-- Productos -->
+          <div>
+            <h3 style="margin-bottom: 1.5rem; color: var(--color-primary);">🍗 Menú Disponible</h3>
+            <div id="productosLista" style="max-height: 60vh; overflow-y: auto;">
+              <!-- Productos se cargan con JS -->
+            </div>
+          </div>
+
+          <!-- Carrito -->
+          <div>
+            <h3 style="margin-bottom: 1.5rem; color: var(--color-primary);">🛒 Carrito Actual</h3>
+            <div id="carritoItems" style="max-height: 40vh; overflow-y: auto; margin-bottom: 1.5rem;"></div>
+            
+            <div class="total">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                <span>Subtotal:</span>
+                <span id="subtotal">S/ 0.00</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; font-size: 1.1rem;">
+                <strong>TOTAL:</strong>
+                <strong id="totalFinal">S/ 0.00</strong>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <button onclick="confirmarPedido()" class="btn" style="flex: 1;"> Confirmar</button>
+              <button onclick="limpiarCarrito()" class="btn btn-danger" style="flex: 1;"> Vaciar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/pos.js"></script>
+</body>
+</html>

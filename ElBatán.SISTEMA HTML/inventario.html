@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventario - El Batán</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="main-header"></div>
+  
+  <main id="main-content">
+    <div class="container">
+      <div class="card">
+        <h1> GESTIÓN DE INVENTARIO </h1>
+        
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+          <button onclick="mostrarStockCompleto()" class="btn"> Ver Todo Stock</button>
+          <button onclick="mostrarStockCritico()" class="btn btn-warning"> Stock Crítico</button>
+          <button onclick="actualizarStockManual()" class="btn btn-success"> Actualizar Stock</button>
+        </div>
+        
+        <div id="inventarioContent">
+          <!-- Contenido dinámico del inventario -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/inventario.js"></script>
+</body>
+</html>
