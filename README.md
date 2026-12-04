@@ -68,3 +68,21 @@ El directorio [PART.II.JS/js](ElBat%C3%A1n.SISTEMA%20HTML/PART.II.JS/js) contien
 - El punto de venta y otros módulos solicitan `assets/js/utils.js`. El archivo disponible se llama `assets/js/util.js`. La ruta incorrecta produce un error 404 e interrumpe la inicialización al llamar a `cargarHeader()`.
 - El inicio de sesión valida las cuentas de prueba definidas en `assets/js/app.js`. Las cuentas gestionadas en `usuarios.html` se guardan en `batan_usuarios` y el formulario de acceso sigue usando su lista fija.
 - El HTML del ejercicio `PART.II.JS/js/index.html` solicita `js/main.js`. Su archivo `main.js` está en la misma carpeta que el HTML.
+
+## Autor
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+      Programador en desarrollo y autor del proyecto base de <strong> El Batán · Sistema de ventas para pollería </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
+
+<sub>© 2026 James Rios</sub>
