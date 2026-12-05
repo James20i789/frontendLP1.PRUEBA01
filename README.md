@@ -78,7 +78,7 @@ El directorio [PART.II.JS/js](ElBat%C3%A1n.SISTEMA%20HTML/PART.II.JS/js) contien
     </td>
     <td valign="middle">
       <strong><code> JamesRios</code></strong><br>
-      Programador en desarrollo y autor del proyecto base de <strong> El Batán · Sistema de ventas para pollería </strong>.
+      Programador en desarrollo | Autor de está base | <strong> El Batán · Sistema de ventas para restaurante </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
