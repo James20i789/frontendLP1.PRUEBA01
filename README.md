@@ -2,15 +2,6 @@
 
 El Batán es un prototipo web para gestionar las ventas de un restaurante y pollería. Reúne el punto de venta, el control de existencias y mermas, el seguimiento de entregas y los reportes administrativos. La interfaz está en español y los importes se muestran en soles peruanos (PEN).
 
-## HECHO POR
-
-**James Rios** · **[@James20i789](https://github.com/James20i789)**
-
-- **Bio en GitHub** — «Programador en desarrollo».
-- **Redes del perfil público** — [Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/).
-
-© 2026 James Rios (@James20i789). Todos los derechos reservados.
-
 ## Cómo ejecutarlo
 
 Necesitas Git para clonar el repositorio, Python 3 para iniciar un servidor local y un navegador con JavaScript habilitado. Las páginas se sirven por HTTP para que el navegador pueda cargar los componentes HTML mediante `fetch`.
